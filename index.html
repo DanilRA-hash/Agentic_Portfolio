@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Danil — Computer Science Engineering student specializing in AI, distributed systems, and full-stack development. Engineering reliable systems and building AI-powered solutions." />
+  <meta name="keywords"
+    content="Danil, Computer Science, Software Engineer, AI, Machine Learning, Portfolio, Full Stack Developer" />
+  <meta name="author" content="Danil" />
+  <meta property="og:title" content="Danil — Engineering Harness" />
+  <meta property="og:description"
+    content="CSE student engineering reliable systems and building AI-powered solutions." />
+  <meta property="og:type" content="website" />
+  <title>Danil R A — Engineering Harness</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+
+<body>
+
+  <!-- ============================================================
+     LOADING SCREEN — Premium Unboxing Reveal
+     ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Loading portfolio">
+    <div class="unbox-stage">
+
+      <!-- Phase 1: Monogram -->
+      <div class="unbox-monogram" id="unbox-monogram">
+        <span>D</span>
+      </div>
+
+      <!-- Phase 2: Blueprint frame corners -->
+      <div class="unbox-frame" id="unbox-frame" aria-hidden="true">
+        <span class="frame-corner tl"></span>
+        <span class="frame-corner tr"></span>
+        <span class="frame-corner bl"></span>
+        <span class="frame-corner br"></span>
+        <span class="frame-hline top"></span>
+        <span class="frame-hline bottom"></span>
+        <span class="frame-vline left"></span>
+        <span class="frame-vline right"></span>
+      </div>
+
+      <!-- Phase 3: Identity reveal -->
+      <div class="unbox-identity" id="unbox-identity">
+        <p class="unbox-name">DANIL R A</p>
+        <p class="unbox-tagline">ENGINEERING HARNESS</p>
+        <div class="unbox-divider" aria-hidden="true"></div>
+        <p class="unbox-version">v3.0 · INITIALIZING</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Danil Portfolio Home">
+      <div class="nav-logo-mark" aria-hidden="true">D</div>
+      <span class="nav-logo-text">Danil R A</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#about" id="nav-about">About</a></li>
+      <li><a href="#experience" id="nav-experience">Experience</a></li>
+      <li><a href="#projects" id="nav-projects">Projects</a></li>
+      <li><a href="#achievements" id="nav-achievements">Achievements</a></li>
+      <li><a href="#skills" id="nav-skills">Skills</a></li>
+      <li><a href="#resume" id="nav-resume-link">Resume</a></li>
+      <li><a href="#contact" id="nav-contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <button id="btn-theme-toggle" class="btn-theme-toggle" aria-label="Toggle color theme"
+        title="Toggle light/dark mode">
+        🌙
+      </button>
+      <a href="#resume" class="btn-resume-nav" id="nav-resume-btn" aria-label="Download Resume">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Resume
+      </a>
+    </div>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="nav-mobile" id="mobile-nav" role="navigation" aria-label="Mobile navigation">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#achievements" class="mobile-nav-link">Achievements</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#resume" class="mobile-nav-link">Resume</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- Main content wrapper -->
+  <main id="main-content">
+
+    <!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Left: Text content -->
+          <div class="hero-left fade-in">
+            <div class="hero-eyebrow" aria-label="Section: Engineering Harness">
+              <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+              ENGINEERING HARNESS
+            </div>
+
+            <h1 class="hero-heading" id="hero-heading">
+              Engineering<br />
+              <span class="line-accent">Reliable Systems.</span>
+            </h1>
+
+            <p class="hero-description">
+              Computer Science student building backend systems and ML infrastructure.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#resume" class="btn-primary" id="btn-hero-resume" aria-label="Download Danil's Resume">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Resume
+              </a>
+              <a href="#contact" class="btn-secondary" id="btn-hero-contact" aria-label="Contact Danil">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Profile card -->
+          <div class="hero-right fade-in delay-2">
+            <div class="profile-card" role="complementary" aria-label="Profile information">
+              <div class="photo-wrapper">
+                <div class="photo-ring-outer" aria-hidden="true"></div>
+                <div class="photo-ring-inner" aria-hidden="true"></div>
+                <div class="photo-shimmer" aria-hidden="true"></div>
+                <img src="Profile.jpg" alt="Danil — Computer Science Engineering student" class="profile-photo"
+                  id="profile-photo" loading="eager" />
+              </div>
+
+              <p class="profile-name">Danil R A</p>
+              <p class="profile-role">CS Engineering Student</p>
+
+              <div class="profile-divider" aria-hidden="true"></div>
+
+              <div class="profile-focuses" aria-label="Focus areas">
+                <div class="focus-item">
+                  <span class="focus-dot" aria-hidden="true"></span>
+                  <span>AI & Machine Learning Systems</span>
+                </div>
+                <div class="focus-item">
+                  <span class="focus-dot" aria-hidden="true"></span>
+                  <span>Distributed Systems & Backend</span>
+                </div>
+                <div class="focus-item">
+                  <span class="focus-dot" aria-hidden="true"></span>
+                  <span>Full-Stack Web Development</span>
+                </div>
+                <div class="focus-item">
+                  <span class="focus-dot" aria-hidden="true"></span>
+                  <span>MLOps & System Reliability</span>
+                </div>
+              </div>
+
+              <div class="availability-badge" role="status" aria-live="polite">
+                <span class="availability-dot" aria-hidden="true"></span>
+                OPEN TO OPPORTUNITIES
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">01 / ENVIRONMENT OVERVIEW</p>
+          <h2 class="section-title" id="about-heading">Environment Overview</h2>
+          <p class="section-sub">The system context behind the engineer.</p>
+        </div>
+
+        <div class="about-grid about-grid-full">
+          <div class="about-text fade-in delay-1">
+            <div class="about-highlights-list">
+              <div class="about-highlight-item">
+                <span class="about-highlight-num">01 //</span>
+                <div>
+                  <strong class="about-highlight-title">Backend Architecture</strong>
+                  <p class="about-highlight-desc">Designing reliable, high-throughput backend services and microservice
+                    integrations.</p>
+                </div>
+              </div>
+              <div class="about-highlight-item">
+                <span class="about-highlight-num">02 //</span>
+                <div>
+                  <strong class="about-highlight-title">AI Infrastructure</strong>
+                  <p class="about-highlight-desc">Deploying, optimizing, and benchmarking scalable machine learning
+                    pipelines and models.</p>
+                </div>
+              </div>
+              <div class="about-highlight-item">
+                <span class="about-highlight-num">03 //</span>
+                <div>
+                  <strong class="about-highlight-title">Observability & Scale</strong>
+                  <p class="about-highlight-desc">Methodically resolving software bottlenecks through performance
+                    tracing and isolation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About visual -->
+          <div class="about-visual-wrap fade-in delay-2" aria-hidden="true">
+            <img src="about_visual.png" alt="Engineering workspace" class="about-visual-img" loading="lazy" />
+            <div class="about-visual-overlay"></div>
+            <div class="about-visual-caption">
+              <span class="about-visual-tag">SYSTEM CONTEXT</span>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <div class="info-card fade-in delay-1">
+              <p class="info-card-label">Education</p>
+              <div class="info-card-content">
+                <strong>B.Tech in Computer Science Engineering</strong><br />
+                University Name • 2023 – 2027<br />
+                CGPA: 9.51 / 10.0
+              </div>
+            </div>
+
+            <div class="info-card fade-in delay-2">
+              <p class="info-card-label">Location</p>
+              <div class="info-card-content">
+                <strong>India</strong> — Open to remote & relocation
+              </div>
+            </div>
+
+            <div class="info-card fade-in delay-3">
+              <p class="info-card-label">Interests</p>
+              <div class="info-card-content">
+                Distributed Systems · LLM Infrastructure · MLOps ·
+                Developer Tooling · Open Source · Technical Writing
+              </div>
+            </div>
+
+            <div class="info-card fade-in delay-4">
+              <p class="info-card-label">Engineering Philosophy</p>
+              <div class="info-card-content">
+                <em style="color: var(--text-subtle); font-style: italic;">
+                  "Build systems that are simple to understand, observable in production,
+                  and easy to change."
+                </em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     EXPERIENCE SECTION
+     ============================================================ -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">02 / EXECUTION HISTORY</p>
+          <h2 class="section-title" id="experience-heading">Execution History</h2>
+          <p class="section-sub">Professional experience and internships in the field.</p>
+        </div>
+
+        <div class="experience-grid">
+          <div class="timeline" role="list" aria-label="Work experience timeline">
+
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot active-dot" aria-hidden="true"></div>
+              <div class="timeline-card expandable-card" role="button" tabindex="0" aria-expanded="false"
+                id="exp-card-1">
+                <div class="timeline-header">
+                  <p class="timeline-org">Intel Unnati</p>
+                  <span class="timeline-duration">June 2024 – July 2024</span>
+                </div>
+                <p class="timeline-role">Trainee</p>
+                <div class="expand-hint" aria-hidden="true">Click to expand <span class="expand-arrow">↓</span></div>
+                <div class="expandable-content" aria-hidden="true">
+                  <ul class="timeline-contributions" aria-label="Key contributions">
+                    <li>Developed Eleos, a comprehensive services portal connecting users with transportation,
+                      healthcare, education, finance, government, and housing services through a centralized platform.
+                    </li>
+
+                    <li>Built a full-stack web application using Node.js, Express.js, PostgreSQL, and responsive
+                      frontend technologies, enabling user authentication and service provider management.</li>
+
+                    <li>Implemented role-based access for users, service providers, and administrators, along with
+                      database-driven service listings and provider registration workflows.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-card expandable-card" role="button" tabindex="0" aria-expanded="false"
+                id="exp-card-2">
+                <div class="timeline-header">
+                  <p class="timeline-org">TechCorp Solutions</p>
+                  <span class="timeline-duration">Jun 2024 – Aug 2024</span>
+                </div>
+                <p class="timeline-role">Software Engineering Intern</p>
+                <div class="expand-hint" aria-hidden="true">Click to expand <span class="expand-arrow">↓</span></div>
+                <div class="expandable-content" aria-hidden="true">
+                  <ul class="timeline-contributions">
+                    <li>Developed RESTful microservices using FastAPI and PostgreSQL, improving API throughput by 35%
+                    </li>
+                    <li>Integrated a real-time notification system using WebSockets, improving user engagement metrics
+                      significantly</li>
+                    <li>Refactored legacy authentication module, fixing 12 critical security vulnerabilities identified
+                      in
+                      audit</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-card expandable-card" role="button" tabindex="0" aria-expanded="false"
+                id="exp-card-3">
+                <div class="timeline-header">
+                  <p class="timeline-org">Open Source Contributor</p>
+                  <span class="timeline-duration">2023 – Present</span>
+                </div>
+                <p class="timeline-role">Independent Contributor</p>
+                <div class="expand-hint" aria-hidden="true">Click to expand <span class="expand-arrow">↓</span></div>
+                <div class="expandable-content" aria-hidden="true">
+                  <ul class="timeline-contributions">
+                    <li>Contributed to a popular Python ML tooling library — added distributed training utilities and
+                      improved documentation</li>
+                    <li>Raised and resolved 8 issues in open-source backend frameworks with 200+ GitHub stars combined
+                    </li>
+                    <li>Maintained personal OSS projects with combined 150+ stars across GitHub repositories</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="experience-visual-wrap fade-in delay-2" aria-hidden="true">
+            <canvas id="experience-canvas" class="experience-canvas" width="300" height="240"></canvas>
+            <div class="experience-visual-label">SYSTEM TRACE — ACTIVE PATHS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     PROJECTS SECTION
+     ============================================================ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">03 / SANDBOXES</p>
+          <h2 class="section-title" id="projects-heading">Sandboxes</h2>
+          <p class="section-sub">Isolated environments where ideas are engineered into reality.</p>
+        </div>
+
+        <div class="projects-grid" role="list" aria-label="Project portfolio">
+
+          <!-- Project 1 -->
+          <article class="project-card project-expandable fade-in" role="listitem" aria-expanded="false" tabindex="0"
+            id="proj-1">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project1.png" alt="NeuroRoute" loading="lazy" />
+                <div class="project-status" aria-label="Sandbox Active">
+                  <span class="project-status-dot" aria-hidden="true"></span>
+                  SANDBOX ACTIVE
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">NeuroRoute</h3>
+                <p class="project-tagline">AI semantic routing · sub-100ms · 94% accuracy</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                An AI-powered semantic routing system that intelligently dispatches user queries
+                to specialized LLM agents based on intent classification. Achieves sub-100ms
+                routing latency with 94% accuracy across 12 task categories.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">LangChain</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Docker</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="neuroroute-demo" aria-label="View NeuroRoute demo"
+                  onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="neuroroute-github" aria-label="View NeuroRoute on GitHub"
+                  onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card project-expandable fade-in delay-1" role="listitem" aria-expanded="false"
+            tabindex="0" id="proj-2">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project2.png" alt="SysMesh" loading="lazy" />
+                <div class="project-status">
+                  <span class="project-status-dot" aria-hidden="true"></span>
+                  SANDBOX ACTIVE
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">SysMesh</h3>
+                <p class="project-tagline">Distributed microservices · 10k+ rps · fault-tolerant</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                A distributed microservices orchestration platform with automatic service
+                discovery, load balancing, and circuit-breaker patterns. Handles 10k+ requests
+                per second with built-in fault tolerance.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Go</span>
+                <span class="tag">gRPC</span>
+                <span class="tag">Kubernetes</span>
+                <span class="tag">Prometheus</span>
+                <span class="tag">Consul</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="sysmesh-demo" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="sysmesh-github" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card project-expandable fade-in delay-2" role="listitem" aria-expanded="false"
+            tabindex="0" id="proj-3">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project3.png" alt="ObserveKit" loading="lazy" />
+                <div class="project-status" style="color: var(--warning); border-color: rgba(245,158,11,0.25);">
+                  <span class="project-status-dot" style="background: var(--warning);" aria-hidden="true"></span>
+                  IN PROGRESS
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">ObserveKit</h3>
+                <p class="project-tagline">Real-time ML monitoring · drift detection · multi-framework</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                Real-time ML model monitoring dashboard that tracks prediction drift, data
+                quality, and performance degradation. Supports plug-and-play integration
+                with PyTorch, TensorFlow, and scikit-learn pipelines.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">React</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">Grafana</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="observekit-demo" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="observekit-github" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card project-expandable fade-in delay-3" role="listitem" aria-expanded="false"
+            tabindex="0" id="proj-4">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project4.png" alt="DocuForge" loading="lazy" />
+                <div class="project-status">
+                  <span class="project-status-dot" aria-hidden="true"></span>
+                  SANDBOX ACTIVE
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">DocuForge</h3>
+                <p class="project-tagline">AI document intelligence · 91% extraction accuracy</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                AI-powered document intelligence platform that extracts structured data from
+                unstructured PDFs, contracts, and forms. Uses a fine-tuned vision-language model
+                with 91% extraction accuracy on domain-specific documents.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Transformers</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">AWS S3</span>
+                <span class="tag">OCR</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="docuforge-demo" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="docuforge-github" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card project-expandable fade-in delay-1" role="listitem" aria-expanded="false"
+            tabindex="0" id="proj-5">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project5.png" alt="ContextCache" loading="lazy" />
+                <div class="project-status">
+                  <span class="project-status-dot" aria-hidden="true"></span>
+                  SANDBOX ACTIVE
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">ContextCache</h3>
+                <p class="project-tagline">LLM context caching · 60% token reduction · semantic similarity</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                Intelligent LLM context management system that uses semantic similarity to
+                cache and reuse computation across similar prompts. Reduces token consumption
+                by up to 60% in conversational AI applications.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">FAISS</span>
+                <span class="tag">OpenAI API</span>
+                <span class="tag">Redis</span>
+                <span class="tag">FastAPI</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="contextcache-demo" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="contextcache-github" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card project-expandable fade-in delay-2" role="listitem" aria-expanded="false"
+            tabindex="0" id="proj-6">
+            <div class="project-card-collapsed">
+              <div class="project-image-wrapper">
+                <img src="project6.png" alt="FlowScript" loading="lazy" />
+                <div class="project-status" style="color: var(--warning); border-color: rgba(245,158,11,0.25);">
+                  <span class="project-status-dot" style="background: var(--warning);" aria-hidden="true"></span>
+                  IN PROGRESS
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">FlowScript</h3>
+                <p class="project-tagline">Low-code automation · 30+ connectors · drag-and-drop pipelines</p>
+                <div class="project-expand-hint" aria-hidden="true">
+                  <span>Tap to explore</span>
+                  <span class="proj-expand-arrow">↓</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-expanded" aria-hidden="true">
+              <p class="project-desc">
+                Visual low-code automation workflow builder that lets developers compose complex
+                data pipelines through a drag-and-drop interface. Supports 30+ integration
+                connectors and custom JavaScript transform functions.
+              </p>
+              <div class="project-tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">React Flow</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">BullMQ</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link primary" id="flowscript-demo" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="flowscript-github" onclick="event.stopPropagation()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     ACHIEVEMENTS SECTION
+     ============================================================ -->
+    <section id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">04 / OBSERVABILITY LOGS</p>
+          <h2 class="section-title" id="achievements-heading">Observability Logs</h2>
+          <p class="section-sub">Certifications, awards, and recognition events.</p>
+        </div>
+
+
+        <div class="achievements-grid" role="list" aria-label="Achievements and certifications">
+
+          <div class="achievement-card achievement-expandable fade-in" role="button" tabindex="0" aria-expanded="false"
+            id="ach-1">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon">🏆</div>
+              <p class="achievement-name">Smart India Hackathon</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Ministry of Education, Government of India</p>
+              <p class="achievement-date">2025</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-1" role="button" tabindex="0"
+            aria-expanded="false" id="ach-2">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon success">🎓</div>
+              <p class="achievement-name">AWS Solutions Architect</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Amazon Web Services</p>
+              <p class="achievement-date">Certified 2024 · Expires 2027</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-2" role="button" tabindex="0"
+            aria-expanded="false" id="ach-3">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon warning">⚡</div>
+              <p class="achievement-name">Google Summer of Code</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Google Open Source Programs Office</p>
+              <p class="achievement-date">2024</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-3" role="button" tabindex="0"
+            aria-expanded="false" id="ach-4">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon">🔬</div>
+              <p class="achievement-name">Best Paper Award (NLP)</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">International Student Research Symposium</p>
+              <p class="achievement-date">2025</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-1" role="button" tabindex="0"
+            aria-expanded="false" id="ach-5">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon success">✅</div>
+              <p class="achievement-name">TensorFlow Developer</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Google for Developers</p>
+              <p class="achievement-date">Certified 2023</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-2" role="button" tabindex="0"
+            aria-expanded="false" id="ach-6">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon">🥇</div>
+              <p class="achievement-name">University Merit Scholarship</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Academic Excellence Award — Top 3%</p>
+              <p class="achievement-date">2022 – 2026 (All semesters)</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in delay-3" role="button" tabindex="0"
+            aria-expanded="false" id="ach-7">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon success">🛡️</div>
+              <p class="achievement-name">Kubernetes Developer (CKAD)</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Cloud Native Computing Foundation (CNCF)</p>
+              <p class="achievement-date">Certified 2024</p>
+            </div>
+          </div>
+
+          <div class="achievement-card achievement-expandable fade-in" role="button" tabindex="0" aria-expanded="false"
+            id="ach-8">
+            <div class="achievement-collapsed">
+              <div class="achievement-icon warning">🚀</div>
+              <p class="achievement-name">HackMIT Finalist</p>
+            </div>
+            <div class="achievement-expanded" aria-hidden="true">
+              <p class="achievement-org">Massachusetts Institute of Technology</p>
+              <p class="achievement-date">2024</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     SKILLS SECTION
+     ============================================================ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">05 / TOOLS</p>
+          <h2 class="section-title" id="skills-heading">Tools</h2>
+          <p class="section-sub">The technology stack powering the harness.</p>
+        </div>
+
+        <div class="skills-grid" role="list" aria-label="Technical skills">
+
+          <div class="skill-category skill-expandable fade-in" role="button" tabindex="0" aria-expanded="false"
+            id="skill-1">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">⌨️</span>
+                Languages
+              </p>
+              <canvas class="sparkline-canvas" id="spark-0" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills" aria-label="Programming languages">
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">TypeScript</span>
+                <span class="skill-pill">Go</span>
+                <span class="skill-pill">Java</span>
+                <span class="skill-pill">C++</span>
+                <span class="skill-pill">Rust</span>
+                <span class="skill-pill">SQL</span>
+                <span class="skill-pill">Bash</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category skill-expandable fade-in delay-1" role="button" tabindex="0" aria-expanded="false"
+            id="skill-2">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">🤖</span>
+                AI &amp; ML
+              </p>
+              <canvas class="sparkline-canvas" id="spark-1" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills">
+                <span class="skill-pill">PyTorch</span>
+                <span class="skill-pill">TensorFlow</span>
+                <span class="skill-pill">Transformers</span>
+                <span class="skill-pill">LangChain</span>
+                <span class="skill-pill">FAISS</span>
+                <span class="skill-pill">scikit-learn</span>
+                <span class="skill-pill">ONNX</span>
+                <span class="skill-pill">MLflow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category skill-expandable fade-in delay-2" role="button" tabindex="0" aria-expanded="false"
+            id="skill-3">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">🌐</span>
+                Web Dev
+              </p>
+              <canvas class="sparkline-canvas" id="spark-2" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills">
+                <span class="skill-pill">Next.js</span>
+                <span class="skill-pill">React</span>
+                <span class="skill-pill">FastAPI</span>
+                <span class="skill-pill">Node.js</span>
+                <span class="skill-pill">GraphQL</span>
+                <span class="skill-pill">REST</span>
+                <span class="skill-pill">WebSockets</span>
+                <span class="skill-pill">gRPC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category skill-expandable fade-in delay-3" role="button" tabindex="0" aria-expanded="false"
+            id="skill-4">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">🗄️</span>
+                Databases
+              </p>
+              <canvas class="sparkline-canvas" id="spark-3" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills">
+                <span class="skill-pill">PostgreSQL</span>
+                <span class="skill-pill">MongoDB</span>
+                <span class="skill-pill">Redis</span>
+                <span class="skill-pill">Elasticsearch</span>
+                <span class="skill-pill">Pinecone</span>
+                <span class="skill-pill">ClickHouse</span>
+                <span class="skill-pill">SQLite</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category skill-expandable fade-in" role="button" tabindex="0" aria-expanded="false"
+            id="skill-5">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">☁️</span>
+                Cloud &amp; DevOps
+              </p>
+              <canvas class="sparkline-canvas" id="spark-4" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills">
+                <span class="skill-pill">AWS</span>
+                <span class="skill-pill">GCP</span>
+                <span class="skill-pill">Docker</span>
+                <span class="skill-pill">Kubernetes</span>
+                <span class="skill-pill">Terraform</span>
+                <span class="skill-pill">GitHub Actions</span>
+                <span class="skill-pill">Prometheus</span>
+                <span class="skill-pill">Grafana</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category skill-expandable fade-in delay-1" role="button" tabindex="0" aria-expanded="false"
+            id="skill-6">
+            <div class="skill-cat-header">
+              <p class="skill-cat-label">
+                <span class="skill-cat-icon" aria-hidden="true">🔧</span>
+                Tools &amp; Platforms
+              </p>
+              <canvas class="sparkline-canvas" id="spark-5" width="60" height="24" aria-hidden="true"></canvas>
+            </div>
+            <div class="skill-pills-wrap" aria-hidden="true">
+              <div class="skill-pills">
+                <span class="skill-pill">Git</span>
+                <span class="skill-pill">Linux</span>
+                <span class="skill-pill">Vim</span>
+                <span class="skill-pill">VS Code</span>
+                <span class="skill-pill">Jupyter</span>
+                <span class="skill-pill">Postman</span>
+                <span class="skill-pill">Notion</span>
+                <span class="skill-pill">Figma</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     RESUME SECTION
+     ============================================================ -->
+    <section id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">06 / EXPORT CONFIGURATION</p>
+          <h2 class="section-title" id="resume-heading">Export Configuration</h2>
+          <p class="section-sub">Download the full system specification.</p>
+        </div>
+
+        <div class="resume-container fade-in delay-1">
+          <div class="resume-preview" aria-hidden="true">
+            <div class="resume-preview-inner">
+              <div class="resume-preview-line heading"></div>
+              <div class="resume-preview-line sub"></div>
+              <div class="resume-preview-section">
+                <div class="resume-preview-line w-3/4"></div>
+                <div class="resume-preview-line w-full"></div>
+                <div class="resume-preview-line w-2/3"></div>
+                <div class="resume-preview-line w-full"></div>
+                <div class="resume-preview-line w-1/2"></div>
+              </div>
+              <div class="resume-preview-section">
+                <div class="resume-preview-line w-full"></div>
+                <div class="resume-preview-line w-3/4"></div>
+                <div class="resume-preview-line w-full"></div>
+                <div class="resume-preview-line w-2/3"></div>
+              </div>
+              <div class="resume-preview-section">
+                <div class="resume-preview-line w-1/2"></div>
+                <div class="resume-preview-line w-full"></div>
+                <div class="resume-preview-line w-3/4"></div>
+                <div class="resume-preview-line w-full"></div>
+              </div>
+            </div>
+            <div class="resume-overlay"></div>
+          </div>
+
+          <div class="resume-cta">
+            <h3>Danil's Resume</h3>
+            <p>
+              A complete overview of my academic background, professional experience,
+              projects, certifications, and technical skills. Formatted and ready for
+              recruiter review.
+            </p>
+
+            <div class="resume-meta">
+              <div class="resume-meta-item">
+                <span class="dot"></span>
+                Last updated: June 2026
+              </div>
+              <div class="resume-meta-item">
+                <span class="dot"></span>
+                Format: PDF — ATS Optimized
+              </div>
+              <div class="resume-meta-item">
+                <span class="dot"></span>
+                Length: 1 Page
+              </div>
+            </div>
+
+            <a href="#" class="btn-download" id="btn-download-resume" aria-label="Download Danil's Resume PDF">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label" aria-hidden="true">07 / OPEN CONNECTION</p>
+          <h2 class="section-title" id="contact-heading">Open Connection</h2>
+          <p class="section-sub">Reach out — I'm open to opportunities, collaborations, and conversations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <form class="contact-form fade-in delay-1" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name"
+                  autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="your@email.com"
+                  autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="What's this about?"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" class="form-textarea"
+                placeholder="Tell me about the opportunity or project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" id="btn-send-message"
+              style="width: 100%; justify-content: center;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              Send Message
+            </button>
+          </form>
+
+          <!-- Contact Sidebar -->
+          <div class="contact-sidebar fade-in delay-2">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-link-card"
+              id="contact-github" aria-label="Visit Danil's GitHub profile">
+              <div class="contact-link-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-link-label">GitHub</p>
+                <p class="contact-link-value">github.com/danil</p>
+              </div>
+              <span class="contact-link-arrow">→</span>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link-card"
+              id="contact-linkedin" aria-label="Visit Danil's LinkedIn profile">
+              <div class="contact-link-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-link-label">LinkedIn</p>
+                <p class="contact-link-value">linkedin.com/in/danil</p>
+              </div>
+              <span class="contact-link-arrow">→</span>
+            </a>
+
+            <a href="mailto:danil@email.com" class="contact-link-card" id="contact-email-link"
+              aria-label="Send email to Danil">
+              <div class="contact-link-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-link-label">Email</p>
+                <p class="contact-link-value">danil@email.com</p>
+              </div>
+              <span class="contact-link-arrow">→</span>
+            </a>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          &copy; 2026 <span>Danil</span> &mdash; All rights reserved.
+        </p>
+        <p class="footer-tag">HARNESS v2.1.0 &mdash; Built with precision</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive">
+    <span class="toast-icon" id="toast-icon">✓</span>
+    <span id="toast-msg">Message sent successfully!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
